@@ -1,0 +1,15 @@
+CONTRIBUTIONS AU MINI-PROJET
+
+Nom et prénom : Mouhamadou Diallo
+Filière : Genie Informatique
+
+Répartition des tâches :
+- Conception de la base de données Oracle.
+- Création des tables et définition des contraintes d'intégrité.
+- Insertion des données de test.
+- Développement de l'application Python.
+- Implémentation des fonctionnalités de gestion des films et des notes.
+- Réalisation des tests.
+- Rédaction de la documentation et du rapport.
+
+Projet réalisé individuellement.

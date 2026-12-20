@@ -25,14 +25,15 @@ L'application propose les fonctionnalités suivantes :
 MovieRatingSystem/
 │
 ├── sql/
-│   ├── 01_creation_utilisateur.sql
-│   ├── 02_creation_base.sql
-│   └── 03_tests.sql
+│   ├── creation_insertion.sql
+│   ├── creation_utilisateur.sql
+│   └── requetes.sql
 │
-├── main.py
+├── application.py
 ├── database.py
 ├── .env.example
 ├── .gitignore
+├── constributions.txt
 ├── requirements.txt
 └── README.md
 ```
@@ -64,7 +65,7 @@ Avant d'exécuter le projet, il faut disposer de :
 **1. Cloner le projet**
 
 ```bash
-git clone URL_DU_DEPOT
+git clone https://github.com/mouhamadou-diallo-dev/MovieRatingSystem.git
 cd MovieRatingSystem
 ```
 
@@ -107,7 +108,7 @@ Les tables et les séquences nécessaires doivent être créées avant le lancem
 Lancer l'application avec la commande :
 
 ```bash
-python main.py
+python application.py
 ```
 
 Le menu principal s'affiche :
